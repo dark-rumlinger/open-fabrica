@@ -1,0 +1,128 @@
+# Open Fabrica End-User License Agreement (EULA)
+
+Copyright (c) 2026 Dark Rumlinger (<https://github.com/dark-rumlinger/open-fabrica>)
+All Rights Reserved.
+
+This End-User License Agreement ("Agreement") governs your download,
+installation, and use of the Open Fabrica software, including desktop, server,
+and Android builds, documentation, and bundled assets ("Software").
+
+By downloading, installing, or running the Software, you agree to the terms of
+this Agreement. If you do not agree, do not install or use the Software.
+
+---
+
+## 1. License Grant (Free for Personal and Commercial Use)
+
+Subject to your compliance with this Agreement, Dark Rumlinger ("Licensor")
+grants you a free, worldwide, non-exclusive, non-transferable, revocable
+license to download, install, and run unmodified copies of the Software on
+devices and servers you own or control, for personal, educational, internal
+business, or commercial use.
+
+You may use the Software to build, run, and self-host applications for yourself,
+your organization, or your clients at no license fee.
+
+---
+
+## 2. Ownership of Your Applications and Data
+
+**You own 100% of what you create.**
+
+All applications, source code, pages, databases, files, media, and other output
+that you create or host using the Software ("User Creations") belong solely to
+you. Licensor claims no ownership or royalty over your User Creations.
+
+Platform-managed client helper scripts emitted into generated projects under
+`__of/` (such as authentication, UI, barcode, camera, realtime, and WebRTC
+helpers) are licensed under the MIT License (see `LICENSE-CLIENT-HELPERS`), so
+you may freely distribute and deploy your User Creations anywhere.
+
+---
+
+## 3. Restrictions (All Rights Reserved on Open Fabrica)
+
+Except as expressly permitted by this Agreement or required by applicable law,
+you may **not**:
+
+1. **Reverse Engineer:** Decompile, disassemble, reverse engineer, or attempt
+   to derive the source code or underlying proprietary algorithms of the
+   Software, except to the limited extent strictly permitted by mandatory
+   applicable law.
+2. **Modify or Create Derivative Works:** Modify, patch, translate, or create
+   derivative versions of the Software binaries or bundled prompt/runtime
+   assets.
+3. **Resell, White-Label, or Compete:** Sell, rent, lease, sublicense,
+   rebrand, white-label, or bundle the Software into a commercial product, or
+   operate the Software itself as a hosted multi-tenant app-builder service or
+   competing platform without prior written permission from Licensor.
+4. **Redistribute Modified Copies:** Redistribute modified binaries or mirror
+   the Software under misleading names. Linking users to the official GitHub
+   Releases page is always welcome.
+5. **Remove Notices:** Alter or remove any copyright, license, or third-party
+   attribution notices included with the Software.
+
+For commercial licensing, OEM embedding, enterprise agreements, or custom
+government builds, contact **Dark Rumlinger** at `dark_rumlinger@protonmail.com`.
+
+---
+
+## 4. Local Hardware, Networks, and Responsible Use
+
+The Software can interact with local networks, external domains, printers,
+scanners, cameras, microphones, radios, serial devices, smart-home controllers,
+and other physical hardware. You are solely responsible for:
+
+- Obtaining all required permissions before accessing devices, networks,
+  cameras, audio, or personal data.
+- Complying with all applicable local, national, and international laws
+  (including privacy, telecommunications, radio frequency, and data protection
+  laws).
+- Securing your own servers, domains, API keys, passwords, and backups.
+
+---
+
+## 5. Third-Party Components and AI Providers
+
+The Software bundles third-party open-source components governed by their own
+licenses, listed in `THIRD_PARTY_LICENSES`. Nothing in this Agreement restricts
+any rights granted to you by those third-party open-source licenses.
+
+When you connect third-party AI model providers, cloud services, or APIs, your
+use of those services is governed solely by your agreements with those
+providers.
+
+---
+
+## 6. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, SECURITY, AND
+NON-INFRINGEMENT. YOU USE THE SOFTWARE AT YOUR OWN RISK.
+
+---
+
+## 7. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL LICENSOR
+BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR
+PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS, REVENUE, BUSINESS, OR HARDWARE
+DAMAGE ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF OR INABILITY TO USE THE
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+---
+
+## 8. Termination
+
+This license terminates automatically if you breach any material term of this
+Agreement. Upon termination, you must stop using and delete all copies of the
+Software. Sections 2, 3, 5, 6, and 7 survive termination.
+
+---
+
+## 9. General
+
+Licensor reserves all rights not expressly granted in this Agreement. If any
+provision is held unenforceable, the remaining provisions remain in full force
+and effect.
