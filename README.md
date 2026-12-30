@@ -4,12 +4,13 @@
 
 # Open Fabrica Community Edition
 
-It's getting harder and harder to explain Open Fabrica in a few words, so let's break it down into three parts.
+It's getting harder and harder to explain Open Fabrica so let's break it down into a few parts:
 
-**A frictionless platform, proof against internet and society collapse, which:**
+**A single file frictionless platform, which:**
 1. Is a fully autonomous, best-in-class app/site/game builder
 2. Serves your projects in a variety of ways
 3. Talks to your local and network hardware
+4. Can still operate and serve during internet blackout
 
 But that's just the tip of the iceberg and you're probably still in the dark. We will release the full documentation, including the security and feature lists early January. It's all written by hand, so please bear with us.
 
