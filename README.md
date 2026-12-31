@@ -14,6 +14,12 @@ Let's cut to the chase, it's the best and most powerful 'AI powered' software yo
 
 It works best if you try it yourself. Start easy and soon you'll come up with the most amazing ideas before you even know it. 
 
+## Try it
+
+1. Grab the latest release from [Releases](https://github.com/dark-rumlinger/open-fabrica/releases).
+2. Double-click it on Windows, run `./openfabrica` on macOS or Linux, or install the APK on Android.
+3. Follow the quick setup and start building right after!
+
 ## Fun videos
 
 We hope these videos help you understand the platform a little better and give you an idea about its capabilities power.
@@ -90,11 +96,6 @@ Step by step walkthroughs covering setup, building, sharing, and integrations:
 
 For the full list of videos check [youtube.com/@open_fabrica](https://www.youtube.com/@open_fabrica)
 
-## Try it
-
-1. Grab the latest release from [Releases](https://github.com/dark-rumlinger/open-fabrica/releases).
-2. Double-click it on Windows, run `./openfabrica` on macOS or Linux, or install the APK on Android.
-3. Follow the quick setup and start building right after!
 
 ## Documentation
 
