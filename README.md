@@ -14,11 +14,12 @@ It's getting harder and harder to explain Open Fabrica so let's break it down in
 
 But that's just the tip of the iceberg and you're probably still in the dark. We will release the full documentation, including the security and feature lists early January. It's all written by hand, so please bear with us.
 
-## See it
+## Fun videos
 
-We hope these videos help you understand the platform a little better and help you get going:
+We hope these videos help you understand the platform a little better and give you an idea about its power.
 
 
+## Boring videos
 
 For the full list of videos check [youtube.com/@open_fabrica](https://www.youtube.com/@open_fabrica)
 
@@ -44,7 +45,7 @@ We understand that you may want to wait for binaries officially signed for Windo
 
 ## Hackers are invited
 
-Found a security bug? Report it privately via GitHub Security Advisories or reach out via [dark_rumlinger@protonmail.com](mailto:dark_rumlinger@protonmail.com).
+Found a security bug? Reach out via [dark_rumlinger@protonmail.com](mailto:dark_rumlinger@protonmail.com) until we sorted the official way on this platform.
 
 ## About
 
