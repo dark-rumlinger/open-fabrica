@@ -10,7 +10,7 @@ Let's cut to the chase, it's the best and most powerful 'AI powered' software yo
 1. Is a fully autonomous, best-in-class app/site/game builder
 2. Serves your projects in a variety of ways
 3. Talks to your local and network hardware
-4. Still operates and serves during a total internet blackout and/ or when AI finally took over
+4. Still operates and serves during a total internet blackout and/ or when AI finally takes over
 
 It works best if you try it yourself. Start easy and soon you'll come up with the most amazing ideas before you even know it. 
 
