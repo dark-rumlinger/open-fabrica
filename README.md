@@ -14,11 +14,9 @@ Let's cut to the chase, it's the best and most powerful 'AI powered' software yo
 
 It works best if you try it yourself. Start easy and soon you'll come up with the most amazing ideas before you even know it. 
 
-Checkout some fun (or boring) videos below, it will all make sense soon. We will release the full documentation, including the security and feature lists early January.
-
 ## Fun videos
 
-We hope these videos help you understand the platform a little better and give you an idea about its power.
+We hope these videos help you understand the platform a little better and give you an idea about its capabilities power.
 
 
 ## Boring (and terrible AI narrated) videos
