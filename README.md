@@ -20,7 +20,6 @@ Checkout some fun (or boring) videos below, it will all make sense soon. We will
 
 We hope these videos help you understand the platform a little better and give you an idea about its power.
 
-[i manually will do these]
 
 ## Boring (and terrible AI narrated) videos
 
