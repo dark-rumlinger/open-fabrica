@@ -2,7 +2,7 @@
 <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Freeware%20EULA-2b2b2b?style=flat-square" alt="License: Freeware EULA" /></a>
 <img src="https://img.shields.io/badge/Platforms-Windows%20%2F%20macOS%20%2F%20Linux%20%2F%20Pi%20%2F%20Android-1c1c1c?style=flat-square" alt="Supported Platforms" />
 
-# Open Fabrica Community Edition
+# Open Fabrica
 
 It's getting harder and harder to explain Open Fabrica so let's break it down into a few parts:
 
