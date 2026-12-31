@@ -26,63 +26,63 @@ Step by step walkthroughs covering setup, building, sharing, and integrations:
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://youtu.be/WiBrVpQOVGk?si=NaJjajlPBBG0__ap"><img src="./guides/thumbs/open-fabrica-overview.jpg" width="400" alt="Welcome to Open Fabrica" /></a>
+      <a href="https://youtu.be/WiBrVpQOVGk"><img src="./guides/thumbs/open-fabrica-overview.jpg" width="400" alt="Welcome to Open Fabrica" /></a>
     </td>
     <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_SETUP_OPEN_FABRICA"><img src="./guides/thumbs/setup-open-fabrica.jpg" width="400" alt="How to set up Open Fabrica" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_ADD_AI_PROVIDER"><img src="./guides/thumbs/add-ai-provider.jpg" width="400" alt="How to add an AI provider" /></a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_CONNECT_LOCAL_AI"><img src="./guides/thumbs/connect-local-ai.jpg" width="400" alt="How to run free local AI with Ollama" /></a>
+      <a href="https://youtu.be/t4dl_mHUFWo"><img src="./guides/thumbs/setup-open-fabrica.jpg" width="400" alt="How to set up Open Fabrica" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_CREATE_FIRST_PROJECT"><img src="./guides/thumbs/create-first-project.jpg" width="400" alt="How to create your first project" /></a>
+      <a href="https://youtu.be/r54bVNEeoq8"><img src="./guides/thumbs/add-ai-provider.jpg" width="400" alt="How to add an AI provider" /></a>
     </td>
     <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_EXPLORE_PROJECT_TABS"><img src="./guides/thumbs/explore-project-tabs.jpg" width="400" alt="Understanding project tabs in Open Fabrica" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_SHARE_ON_LOCAL_NETWORK"><img src="./guides/thumbs/share-on-local-network.jpg" width="400" alt="How to share a project on your home Wi-Fi or hotspot" /></a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_PUBLISH_TO_INTERNET"><img src="./guides/thumbs/publish-to-internet.jpg" width="400" alt="How to publish a project to the internet" /></a>
+      <a href="https://youtu.be/Ktd1BdNOnB8"><img src="./guides/thumbs/connect-local-ai.jpg" width="400" alt="How to run free local AI with Ollama" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_EXPORT_PROJECT_RELEASES"><img src="./guides/thumbs/export-project-releases.jpg" width="400" alt="How to use snapshots, staging, and project exports" /></a>
+      <a href="https://youtu.be/NrVYqpYH5AI"><img src="./guides/thumbs/create-first-project.jpg" width="400" alt="How to create your first project" /></a>
     </td>
     <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_BACKUP_AND_TRANSFER"><img src="./guides/thumbs/backup-and-transfer.jpg" width="400" alt="How to back up and transfer Open Fabrica" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_CONNECT_MCP_SERVERS"><img src="./guides/thumbs/connect-mcp-servers.jpg" width="400" alt="How to connect to MCP servers (Blender example)" /></a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_SETUP_REMOTE_STUDIO"><img src="./guides/thumbs/setup-remote-studio.jpg" width="400" alt="How to set up Remote Studio" /></a>
+      <a href="https://youtu.be/l93bXbOA0MA"><img src="./guides/thumbs/explore-project-tabs.jpg" width="400" alt="Understanding project tabs in Open Fabrica" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_CONNECT_TELEGRAM"><img src="./guides/thumbs/connect-telegram.jpg" width="400" alt="How to connect Telegram to Open Fabrica" /></a>
+      <a href="https://youtu.be/q1f-wNpK-mI"><img src="./guides/thumbs/share-on-local-network.jpg" width="400" alt="How to share a project on your home Wi-Fi or hotspot" /></a>
     </td>
     <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_USERS_AND_2FA"><img src="./guides/thumbs/users-and-2fa.jpg" width="400" alt="How to manage users and enable two-factor authentication" /></a>
+      <a href="https://youtu.be/oOEuEkwcAqc"><img src="./guides/thumbs/publish-to-internet.jpg" width="400" alt="How to publish a project to the internet" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://youtu.be/TODO_USE_MQTT"><img src="./guides/thumbs/use-mqtt.jpg" width="400" alt="How to use MQTT in Open Fabrica" /></a>
+      <a href="https://youtu.be/Xg5aLtvZ-a0"><img src="./guides/thumbs/export-project-releases.jpg" width="400" alt="How to use snapshots, staging, and project exports" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/Rl6tMWlKSwk"><img src="./guides/thumbs/backup-and-transfer.jpg" width="400" alt="How to back up and transfer Open Fabrica" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/6uYgMzZHb1s"><img src="./guides/thumbs/connect-mcp-servers.jpg" width="400" alt="How to connect to MCP servers (Blender example)" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/sdLOknTSS1k"><img src="./guides/thumbs/setup-remote-studio.jpg" width="400" alt="How to set up Remote Studio" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/qYK02r1W8m0"><img src="./guides/thumbs/connect-telegram.jpg" width="400" alt="How to connect Telegram to Open Fabrica" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/tuWBz1N4Sd0"><img src="./guides/thumbs/users-and-2fa.jpg" width="400" alt="How to manage users and enable two-factor authentication" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/maYokMqNI8c"><img src="./guides/thumbs/use-mqtt.jpg" width="400" alt="How to use MQTT in Open Fabrica" /></a>
     </td>
     <td align="center" width="50%"></td>
   </tr>
