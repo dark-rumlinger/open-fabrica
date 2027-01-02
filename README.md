@@ -2,6 +2,8 @@
 <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Freeware%20EULA-2b2b2b?style=flat-square" alt="License: Freeware EULA" /></a>
 <img src="https://img.shields.io/badge/Platforms-Windows%20%2F%20macOS%20%2F%20Linux%20%2F%20Pi%20%2F%20Android-1c1c1c?style=flat-square" alt="Supported Platforms" />
 
+[Try it](#try-it) · [Off grid mode](#when-the-internet-goes-down) · [Videos](#featured-videos) · [Documentation](#documentation)
+
 # Open Fabrica
 
 **Build the most advanced sites, apps, APIs and (multiplayer) games without any technical knowledge required, all served live on your own machine. It keeps working during total internet blackouts and disaster scenarios.**
@@ -20,6 +22,8 @@ Start with a simple idea. Before long you will be building things you did not th
 1. Grab the latest release from [Releases](https://github.com/dark-rumlinger/open-fabrica/releases).
 2. Double-click it on Windows, run `./openfabrica` on macOS or Linux, or install the APK on Android.
 3. Follow the quick setup and start building right after!
+
+New here? Watch the [overview video](https://youtu.be/WiBrVpQOVGk), follow the [setup guide](./guides/setup-open-fabrica/setup-open-fabrica.md), or jump straight to [all videos](#featured-videos) and [documentation](#documentation).
 
 ## How it fits together
 
