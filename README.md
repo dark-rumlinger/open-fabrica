@@ -20,12 +20,12 @@ It works best if you try it yourself. Start easy and soon you'll come up with th
 2. Double-click it on Windows, run `./openfabrica` on macOS or Linux, or install the APK on Android.
 3. Follow the quick setup and start building right after!
 
-## Fun videos
 
-We hope these videos help you understand the platform a little better and give you an idea about its capabilities power.
+## Videos
 
+Our apologies for the bad AI-narration.
 
-## Boring (and terrible AI narrated) videos
+We will fix these soon enough, but for now we are a bit in a hurry cause the world stage is changing fast.
 
 Step by step walkthroughs covering setup, building, sharing, and integrations:
 
