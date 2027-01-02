@@ -2,17 +2,18 @@
 <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Freeware%20EULA-2b2b2b?style=flat-square" alt="License: Freeware EULA" /></a>
 <img src="https://img.shields.io/badge/Platforms-Windows%20%2F%20macOS%20%2F%20Linux%20%2F%20Pi%20%2F%20Android-1c1c1c?style=flat-square" alt="Supported Platforms" />
 
-# Open Fabrica Public Preview
+# Open Fabrica
 
-Let's cut to the chase, it's the best and most powerful 'AI powered' software you've ever used:
+**Build the most advanced sites, apps, APIs and (multiplayer) games without any technical knowledge required, all served live on your own machine. It keeps working during total internet blackouts and disaster scenarios.**
 
-**A single file frictionless platform, which:**
-1. Is a fully autonomous, best-in-class app/site/game builder
-2. Serves your projects in a variety of ways
-3. Talks to your local and network hardware
-4. Still operates and serves during a total internet blackout and/ or when AI finally takes over
+Open Fabrica is a self contained AI platform that runs on Windows, macOS, Linux, Raspberry Pi, and Android with zero setup.
 
-Try it yourself and be the judge. Start easy and soon you'll come up with the most amazing ideas before you even know it. 
+1. **Builds complete projects autonomously** from plain language, complete with databases, logins, realtime features, offline voice, and automated browser testing.
+2. **Hosts and shares anywhere**, from private local use and home Wi-Fi to the public internet or direct peer to peer.
+3. **Connects directly to your hardware**, including cameras, printers, TVs, smart homes, cars, drones, and IoT sensors.
+4. **Keeps running during a total internet blackout** with local AI, offline voices, and complete off-internet networks over Wi-Fi hotspots, Wi-Fi HaLow, and peer to peer mesh.
+
+Start with a simple idea. Before long you will be building things you did not think were possible on a single device.
 
 ## Try it
 
@@ -20,12 +21,47 @@ Try it yourself and be the judge. Start easy and soon you'll come up with the mo
 2. Double-click it on Windows, run `./openfabrica` on macOS or Linux, or install the APK on Android.
 3. Follow the quick setup and start building right after!
 
+## How it fits together
 
-## Videos
+Everything in Open Fabrica lives inside one file and works together as a single connected system. The builder does not just generate pages; every project it creates can natively combine databases, logins, realtime features, AI, offline voice, physical hardware, MCP tools, and off-grid networks out of the box.
 
-Our apologies for the bad AI-narration.
+**Build and intelligence**
+- **Builder:** Describe what you want in plain language. The builder plans it, creates the full project (interface, database, accounts, APIs, realtime updates, background jobs, payments, email, or AI agents), tests it in a real browser, and fixes its own bugs.
+- **AI providers and offline voice:** Connect cloud AI providers or run free local AI models on your own computer. Optional add-ons installed right inside Open Fabrica add natural offline neural voices, voice cloning from an MP3, WAV, or microphone, offline speech recognition, media processing, and browser checks. Both the builder and every project you create share them automatically.
+- **Multilingual support:** Open Fabrica speaks 12 languages (including right to left support) and replies in your language. Every project you create also has native multilingual support built in, so visitors can switch languages seamlessly without third party translation tools.
 
-We will fix these soon enough, but for now we are a bit in a hurry cause the world stage is changing fast.
+**Host and survive off-grid**
+- **Hosting and sharing:** Every project is ready to use the moment it is built. Run it privately on your device, share it on home Wi-Fi, publish it to the internet with a tunnel or your own domain and HTTPS, or connect peer to peer with no central server.
+- **Off-grid and emergency networks:** Built to keep operating during internet blackouts and disasters. Because libraries, databases, local AI, and offline voices stay on your device, your projects keep working with zero internet, and Open Fabrica can create complete off-internet networks using Wi-Fi hotspots, Wi-Fi HaLow, peer to peer mesh sync, offline maps, cellular modems, and radio reception.
+- **Nodes and companions:** Link multiple PCs, Raspberry Pis, and phones into one encrypted peer to peer mesh. Your projects can share data across devices, borrow hardware from another machine, or send lightweight companion helpers to phones and desktops for GPS, geofences, sensors, and push alerts.
+
+**Connect to the real world**
+- **Hardware, devices, and MQTT:** Give your projects opt in access to real gear (scanned automatically): cameras, TVs, speakers, receipt and label printers, smart home lights and plugs, Apple HomeKit, Bluetooth sensors, cars and Android Auto, 3D printers, robots, drones, NFC tags, MIDI gear, stage lighting, and radios. Every project also includes its own built in MQTT broker so smart sensors, ESP32 boards, and IoT devices can stream live readings straight into your project, save history, and trigger automations with no separate server needed.
+- **Two way MCP connectivity:** Works in both directions. Every project gets its own MCP address (protected by API keys) so external AI tools and assistants can read its data, access files, and run its functions. Open Fabrica can also connect out to other MCP servers (such as Blender or external services) so both the builder and your projects can control them directly.
+- **Remote control, packs, and bots:** Manage Open Fabrica and build projects remotely from your phone, another computer, or Telegram chat. Extend the whole platform with drop in custom packs and connect messaging bots (Telegram, Slack, Discord, WhatsApp) directly to your projects.
+
+**Safe and portable**
+- **Snapshots, exports, and backups:** Test changes safely with staging and version snapshots, share or move any project as a single file, protect logins with two factor authentication, and keep encrypted backups of your entire setup.
+
+## When the internet goes down
+
+Open Fabrica is built to stay useful from a single offline device all the way up to a neighborhood (and beyond) emergency network:
+
+1. **You alone (zero internet, no extra gear)**
+   The internet and mobile data go down. Your projects still open and run normally on your laptop, Raspberry Pi, or phone because their files, databases, offline maps, local AI, and offline voices all live on your device. You can even keep building new projects with local AI.
+2. **One room, home, or shelter (no router needed)**
+   Turn on the built in Wi-Fi hotspot on a laptop, Raspberry Pi, or phone. People nearby join the Wi-Fi or scan a QR code and land straight on your welcome page: a check in board, local group chat, voice and video calls, or a shared offline map. Visitors need no internet connection and no store downloads.
+3. **A street or neighborhood (up to a few kilometers)**
+   Connect a battery powered Wi-Fi HaLow bridge or pair multiple PCs, Raspberry Pis, and phones via QR code into an encrypted peer to peer mesh. Neighbors can run shared supply boards, collaborative notes, local live broadcasts, and tamper evident handoff records with no central server.
+4. **Beyond your neighborhood (city and regional)**
+   When mobile internet collapses or jams, basic SMS often still gets through. Open Fabrica can send and receive two way SMS alerts through an Android phone SIM or a USB cellular modem, and receive local FM and AM emergency radio broadcasts with a cheap USB radio dongle.
+
+*Note: long range LoRa radio messaging is not enabled in this release yet and is planned for a future update.*
+
+
+## Featured videos
+
+Our apologies for the bad AI narration, we will update them soon, but this is an emergency release due to current events on the world stage.
 
 Step by step walkthroughs covering setup, building, sharing, and integrations:
 
@@ -120,7 +156,7 @@ For the full list of videos check [youtube.com/@open_fabrica](https://www.youtub
 - [How to manage users and enable two-factor authentication](./guides/users-and-2fa/users-and-2fa.md) ([PDF](./guides/users-and-2fa/users-and-2fa.pdf))
 - [How to use MQTT in Open Fabrica](./guides/use-mqtt/use-mqtt.md) ([PDF](./guides/use-mqtt/use-mqtt.pdf))
 
-*Early january the full advanced documentation will be available together with security guides*
+*Early January the full advanced documentation will be available together with security guides*
 
 ## Why now?
 The public preview release was scheduled for early 2027. However, with tensions rising on the global stage and an ever-increasing wave of hacking attempts by AI swarms, we think now is the right time, even though this is a community preview and definitely not the first official release, it's good enough.
