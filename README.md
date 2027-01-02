@@ -12,7 +12,7 @@ Let's cut to the chase, it's the best and most powerful 'AI powered' software yo
 3. Talks to your local and network hardware
 4. Still operates and serves during a total internet blackout and/ or when AI finally takes over
 
-It works best if you try it yourself. Start easy and soon you'll come up with the most amazing ideas before you even know it. 
+Try it yourself and be the judge. Start easy and soon you'll come up with the most amazing ideas before you even know it. 
 
 ## Try it
 
